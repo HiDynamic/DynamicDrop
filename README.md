@@ -10,12 +10,32 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/HiDynamic/DynamicDrop/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87_Download-Portable_Windows_.exe-2563EB?style=for-the-badge" alt="Download Portable Windows .exe"></a>
+</p>
+
+<p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/UI-PySide6%20(Qt%206)-41CD52?logo=qt&logoColor=white" alt="PySide6 Qt 6">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="Platforms">
   <img src="https://img.shields.io/badge/100%25%20Free-No%20Ads%20%E2%80%A2%20No%20Telemetry-10B981" alt="Free and Open Source">
 </p>
+
+---
+
+## 📸 Screenshots
+
+<p align="center">
+  <img src="assets/screenshot_transfer.png" alt="DynamicDrop Dual-Pane File Transfer (FTPS / SFTP)" width="92%" />
+</p>
+
+<details>
+<summary><strong>⚙️ View Server Profile &amp; OS Keyring Settings Screen</strong></summary>
+<br>
+<p align="center">
+  <img src="assets/screenshot_settings.png" alt="DynamicDrop Server Credentials & General Settings" width="92%" />
+</p>
+</details>
 
 ---
 

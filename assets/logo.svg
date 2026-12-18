@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131b26"/>
+      <stop offset="100%" stop-color="#0b1017"/>
+    </linearGradient>
+    <linearGradient id="dGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7ef29d"/>
+      <stop offset="48%" stop-color="#2ee5b5"/>
+      <stop offset="100%" stop-color="#00b4ef"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Abgerundeter dunkler Hintergrund -->
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="4"/>
+
+  <!-- D-Bogen (oben links beginnend bis unten) -->
+  <path d="M 68 48
+           H 122
+           C 178 48, 206 82, 206 128
+           C 206 174, 178 208, 122 208
+           H 68
+           V 178
+           H 120
+           C 158 178, 174 156, 174 128
+           C 174 100, 158 78, 120 78
+           H 84
+           C 72 78, 68 68, 68 58
+           Z"
+        fill="url(#dGrad)"/>
+
+  <!-- Sauberer Upload-Pfeil als linker Stamm des D -->
+  <path d="M 90 88
+           L 124 128
+           H 103
+           V 208
+           H 77
+           V 128
+           H 56
+           Z"
+        fill="url(#dGrad)"/>
+</svg>

@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Build / PyInstaller artifacts
+build/
+dist/
+*.spec
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Safety net: never commit local configs, logs, or credential files
+*.log
+.env
+.env.*
+config.local.json
+profiles.json
+*secret*
+*credentials*
+*projects.json
